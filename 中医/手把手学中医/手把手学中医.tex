@@ -1,0 +1,234 @@
+% -*- coding: UTF-8 -*-
+% 手把手学中医：系统入门讲义
+% 第一课：整体框架（阴阳、五行、藏象、气血津液、病因、四诊辨证）
+
+\documentclass[12pt,UTF8]{ctexbook}
+
+\usepackage[top=2.5cm,bottom=2.5cm,left=2.8cm,right=2.8cm]{geometry}
+\usepackage[colorlinks,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+% 目录 chapter 级别加点
+\usepackage{titletoc}
+\titlecontents{chapter}[0pt]{\vspace{2mm}\bf\addvspace{2pt}\filright}{\contentspush{\thecontentslabel\hspace{0.8em}}}{}{\titlerule*[8pt]{.}\contentspage}
+
+% 字体回退，解决难检字显示
+\xeCJKsetup{AutoFallBack=true}
+\setCJKfamilyfont{hei}{SimHei}
+\setCJKfamilyfont{kai}{KaiTi}
+
+\newcommand{\tbox}[1]{\fbox{\parbox{0.9\linewidth}{#1}}}
+
+\title{\heiti\zihao{0} 手把手学中医}
+\author{WangFei}
+\date{2026年12月10日}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\chapter*{写在前面}
+\addcontentsline{toc}{chapter}{写在前面}
+
+本讲义是一套系统学习中医的入门教程，按“基础理论 $\to$ 诊法辨证 $\to$ 中药 $\to$ 方剂 $\to$ 经典与临床”五步推进，每次课聚焦一个主题，力求手把手、可落地。
+
+第一课的任务是搭起整体框架：先弄清楚中医这门学问由哪几块组成、彼此是什么关系，再逐块填入内容。学完本课，你会掌握阴阳五行、藏象、气血津液、病因、四诊辨证这几个核心概念，看中医的常用术语就不再陌生。
+
+要注重安全边界：自学可以理解原理、用于日常调养，但\textbf{涉及具体用药、针灸、治疗自身或家人的疾病时，务必找执业中医师面诊}，切勿照书开方。
+
+\mainmatter
+
+\chapter{学习路线图}
+
+中医学习可以分成五个阶段，环环相扣：
+
+\begin{enumerate}[label=\arabic*.]
+\item \textbf{中医基础理论}：阴阳五行、藏象、气血津液 —— 一切理论的底座。
+\item \textbf{诊法与辨证}：望闻问切、八纲辨证 —— 学会“看证”。
+\item \textbf{中药学}：四气五味、归经、配伍 —— 认识药物工具。
+\item \textbf{方剂学}：君臣佐使、经典方剂 —— 学会组方配伍。
+\item \textbf{经典与临床}：《伤寒论》《金匮要略》、针灸、跟诊实践 —— 由理论走向临床。
+\end{enumerate}
+
+本课进入第一步。
+
+\chapter{阴阳学说}
+
+阴阳是古人概括“一切事物内部对立又统一的两种属性”的哲学模型，中医用它解释生理、病理、药性，几乎所有概念都带阴阳标签。
+
+\section{阴阳的属性}
+
+\begin{table}[htbp]
+\centering
+\caption{阴阳属性对照}
+\begin{tabularx}{\linewidth}{>{\bfseries}c X c X}
+\toprule
+ & 阳 & & 阴 \\
+\midrule
+温度 & 热 & & 寒 \\
+动静 & 动 & & 静 \\
+方位 & 外、上 & & 内、下 \\
+趋向 & 上升 & & 下降 \\
+形态 & 功能（无形） & & 物质（有形） \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+太极图里的两个“鱼眼”提示：\textbf{阴中有阳、阳中有阴}，任何一方内部都含有对立面的种子。
+
+\section{阴阳的四大关系}
+
+\begin{enumerate}[label=\arabic*.]
+\item \textbf{对立制约}：阴阳双方相互约束，如寒能散热、热能驱寒。
+\item \textbf{互根互用}：互为存在前提，“孤阴不生，独阳不长”。
+\item \textbf{消长平衡}：此消彼长，维持动态平衡，失衡则病。
+\item \textbf{相互转化}：一定条件下可向对立面转化，“重阴必阳，重阳必阴”。
+\end{enumerate}
+
+\section{阴阳在医学中的应用}
+
+\begin{itemize}
+\item \textbf{说明组织结构}：上部为阳、下部为阴；体表为阳、体内为阴；六腑为阳、五脏为阴。
+\item \textbf{说明生理功能}：兴奋、亢进属阳，抑制、衰退属阴。
+\item \textbf{说明病理变化}：阴阳偏盛、偏衰、互损、格拒、亡失等。
+\item \textbf{指导诊断与治疗}：辨别证候的阴阳属性，调整阴阳、恢复平衡。
+\end{itemize}
+
+\chapter{五行学说}
+
+五行把万物属性归为木、火、土、金、水五类，重点研究它们之间的\textbf{相生}（滋养促进）与\textbf{相克}（克制约束），这是中医分类脏腑、解释疾病传变的核心工具。
+
+\section{五行的特性与生克}
+
+\begin{itemize}
+\item \textbf{木}：生长、升发、条达、舒畅。
+\item \textbf{火}：温热、升腾、明亮。
+\item \textbf{土}：生化、承载、受纳。
+\item \textbf{金}：清洁、肃降、收敛。
+\item \textbf{水}：寒凉、滋润、向下。
+\end{itemize}
+
+相生（循环）：木生火 $\to$ 火生土 $\to$ 土生金 $\to$ 金生水 $\to$ 水生木。\\
+相克（制约）：木克土、土克水、水克火、火克金、金克木。
+
+\section{五行归类表}
+
+这张表是基础理论中最值得背的一张，是往后一切内容的索引。
+
+\begin{table}[htbp]
+\centering
+\caption{五行归类表}
+\begin{tabularx}{\linewidth}{>{\bfseries}c c c c c c}
+\toprule
+五行 & 木 & 火 & 土 & 金 & 水 \\
+\midrule
+五脏 & 肝 & 心 & 脾 & 肺 & 肾 \\
+五腑 & 胆 & 小肠 & 胃 & 大肠 & 膀胱 \\
+五志 & 怒 & 喜 & 思 & 悲 & 恐 \\
+五味 & 酸 & 苦 & 甘 & 辛 & 咸 \\
+五色 & 青 & 赤 & 黄 & 白 & 黑 \\
+时令 & 春 & 夏 & 长夏 & 秋 & 冬 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{生克关系的应用举例}
+
+\begin{itemize}
+\item \textbf{水生木}：肾（水）滋养肝（木），故有“肝肾同源”之说，肾精不足常致肝血亏虚。
+\item \textbf{木克土}：人在大怒（肝木过旺）时容易吃不下饭、胃胀（脾土被克），即“肝气犯脾”，临床很常见。
+\end{itemize}
+
+\chapter{藏象学说：五脏功能速记}
+
+藏象学说研究脏腑的生理功能、病理变化及相互关系。先记五脏的一句话功能版：
+
+\begin{itemize}[leftmargin=2.5em]
+\item \textbf{心}：主血脉，藏神。心是“君主之官”，主血脉失常则面色差、脉弱；心神不宁则失眠多梦。
+\item \textbf{肝}：主疏泄，藏血。疏泄指调畅气机与情志，肝气郁结则胁胀、易怒、月经不调。
+\item \textbf{脾}：主运化，统血。脾胃是“后天之本、气血生化之源”，脾虚则食少、乏力、便溏。
+\item \textbf{肺}：主气，司呼吸，通调水道。肺为“华盖”居最高位，肺气不宣则咳嗽、鼻塞。
+\item \textbf{肾}：藏精，主水，纳气。肾为“先天之本”，肾精亏虚则发育迟缓、早衰、腰膝酸软。
+\end{itemize}
+
+六腑为胆、胃、小肠、大肠、膀胱、三焦，共同特点是“受纳和传化水谷”，以通降为顺。五脏“藏精气而不泻”，六腑“传化物而不藏”，一藏一传，构成表里配合。
+
+\chapter{气血津液}
+
+脏腑通过气血津液联系全身：
+
+\begin{itemize}
+\item \textbf{气}：推动和调控人体生命活动的精微物质，属阳，无形而主动。
+\item \textbf{血}：循行于脉中、濡养全身的红色液态物质，属阴，有形而主静。
+\item \textbf{津液}：人体一切正常水液的总称，包括津与液，起濡润、滋养作用。
+\end{itemize}
+
+“\textbf{气为血之帅，血为气之母}”：气推动血行、统摄血液，血则载气、养气。这又是一对阴阳互根互用的关系。
+
+\chapter{病因：三类}
+
+\begin{enumerate}[label=\arabic*.]
+\item \textbf{外因 —— 六淫}：风、寒、暑、湿、燥、火六种外感病邪。
+\item \textbf{内因 —— 七情}：喜、怒、忧、思、悲、恐、惊七种情志，过激则伤脏腑。
+\item \textbf{不内外因}：饮食失宜、劳逸过度、外伤、虫兽伤等。
+\end{enumerate}
+
+\chapter{四诊与辨证论治}
+
+辨证论治是中医区别于“见病吃药”的最大特点：同样是感冒，分风寒、风热、气虚等不同“证”，治法完全不同。“证”是对疾病某阶段整体状态的归纳，不等于单个症状。
+
+\section{四诊}
+
+\begin{itemize}[leftmargin=2.5em]
+\item \textbf{望}：观察神色、形态、舌象。
+\item \textbf{闻}：听声音、嗅气味。
+\item \textbf{问}：询问症状、病史。
+\item \textbf{切}：切脉、按触。
+\end{itemize}
+
+\section{八纲辨证}
+
+四诊收集的信息，先归入八纲这四对维度：
+
+\begin{table}[htbp]
+\centering
+\caption{八纲辨证}
+\begin{tabularx}{\linewidth}{c X c X}
+\toprule
+维度 & 内容 & 维度 & 内容 \\
+\midrule
+表里 & 辨病位深浅 & 寒热 & 辨病性寒热 \\
+虚实 & 辨邪正盛衰 & 阴阳 & 总纲，统摄其余六纲 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{论治}
+
+辨证之后确立治法，再选方药或针灸。基本原则包括治病求本、扶正祛邪、调整阴阳、因人因时因地制宜。
+
+\chapter{本课小结与学习建议}
+
+\begin{enumerate}[label=\arabic*.]
+\item 学习路线五步：基础理论 $\to$ 诊法辨证 $\to$ 中药 $\to$ 方剂 $\to$ 经典临床。
+\item 阴阳四大关系：对立制约、互根互用、消长平衡、相互转化。
+\item 五行生克表与五脏功能一句话版，是往后一切内容的索引。
+\item 病因三分类：六淫（外）、七情（内）、饮食劳伤（不内外）。
+\item 八纲：表里、寒热、虚实、阴阳。
+\end{enumerate}
+
+推荐教材，按学习顺序：
+
+\begin{enumerate}[label=\arabic*.]
+\item 《中医基础理论》——“十三五”规划教材（第十版，郑洪新主编），体系最完整。
+\item 秦伯未《中医入门》——篇幅短，适合快速建立感性认识。
+\item 刘力红《思考中医》——偏思想性，适合建立兴趣，不必急着啃。
+\end{enumerate}
+
+下一课预告：深入\textbf{藏象学说}，把心、肝、脾、肺、肾逐个讲透（生理功能、系统联系、常见证型），这是基础理论中最实用的部分。
+
+\end{document}
